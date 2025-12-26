@@ -1,0 +1,48 @@
+body {
+  margin:0;
+  padding:0;
+  height:100vh;
+  background:url("https://i.pinimg.com/736x/10/97/15/109715d572c859d6acce2a75c8a6d3bb.jpg") center/cover no-repeat;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  font-family: Arial, sans-serif;
+}
+
+#chooseText {
+  font-size:24px;
+  color:#6A0DAD;
+  margin-bottom:30px;
+  text-align:center;
+}
+
+.cards {
+  display:flex;
+  gap:30px;
+}
+
+.card {
+  width:220px;
+  height:260px;
+  background:white;
+  border-radius:25px;
+  text-align:center;
+  padding-top:30px;
+  cursor:pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card img {
+  width:150px;
+}
+
+.card h3 {
+  margin-top:15px;
+  color:#6A0DAD;
+}
